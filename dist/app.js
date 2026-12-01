@@ -549,6 +549,14 @@ function setLanguage(language) {
   phone.textContent = chinese ? "+86 15073051689" : "+32 476930753";
   phone.href = chinese ? "tel:+8615073051689" : "tel:+32476930753";
 
+  const email = document.querySelector("[data-contact-email]");
+  email.textContent = chinese ? "AnniHu01@163.com" : "huanni1008@gmail.com";
+  email.href = chinese ? "mailto:AnniHu01@163.com" : "mailto:huanni1008@gmail.com";
+
+  const cvLink = document.querySelector("[data-download-cv]");
+  cvLink.href = chinese ? "assets/CV-Anni-Hu-CN.pdf" : "assets/CV-Anni-Hu-EN.pdf";
+  cvLink.download = chinese ? "胡安妮简历_项目方向.pdf" : "Anni Hu_CV.pdf";
+
   renderLifeBook();
   updateTimerStatus();
   renderTimerCalendar();
